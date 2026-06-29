@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مطعم برافو</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="shortcut icon" href="./images/white-logo.png" type="image/png" />
+  </head>
+  <body lang="ar">
+    <div class="container">
+      <header class="header widthed-section">
+        <div class="hamburger">
+          <input
+            type="checkbox"
+            name="menu"
+            id="menu"
+            class="hamburger__input"
+          />
+          <label for="menu" class="hamburger__label"></label>
+        </div>
+        <a href="#" class="header__logo">
+          <img src="./images/white-logo.png" alt="212Gym logo" class="logo"
+        /></a>
+
+        <nav aria-label="Main navigation" class="navigation">
+          <p class="navigation__title">إكتشف مطعم برافو</p>
+          <ul class="header__nav">
+            <li><a href="#about" class="link">عن المطعم</a></li>
+            <li><a href="#features" class="link">المنيو</a></li>
+            <li><a href="#pricing" class="link">عروضنا</a></li>
+
+            <li><a href="#newSection" class="link">فروعنا</a></li>
+            <li><a href="#contact" class="link">اطلب الآن</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__socials">
+          <a href="https://www.facebook.com/212Gym/" target="_blank"
+            ><img src="./images/Facebook.png" alt="Facebook logo"
+          /></a>
+
+          <a href="https://www.instagram.com/212_gym/" target="_blank"
+            ><img src="./images/Instagram.png" alt="Instagram logo"
+          /></a>
+        </div>
+      </header>
+
+      <main class="main">
+        <section id="about" class="hero widthed-section">
+          <div>
+            <h1 class="hero__title">
+              مش اي اكل يتقال عليه
+              <strong class="highlight">برافو</strong>
+            </h1>
+
+            <p class="text-max-width text hero__text">
+              برافو طعم يتقال عليه برافو <br />اللحق عروض الصيف واستمتع باللمة
+              الحلوة
+            </p>
+
+            <a class="cta-button hero__button" href="#contact"> اطلب دلوقتي </a>
+          </div>
+          <img
+            src="./images/hero.jpg"
+            alt="212Gym fitness illustration"
+            class="image hero__image"
+          />
+        </section>
+
+        <section class="features widthed-sections" id="features">
+          <img
+            class="features__img"
+            src="./images/features.jpg"
+            alt="212Gym training illustration"
+          />
+          <div class="features__content">
+            <h2 class="sub-heading features__heading">منيو برافو ما يتقومش</h2>
+
+            <p class="text features__text">
+              استمتع بتشكيلة متنوعة من وجبات الفراخ واللحوم، والسندوتشات،
+              والوجبات السريعة، مع عروض مميزة تناسب كل الأذواق وتخلي كل زيارة
+              لبرافو تجربة تستحق التكرار.
+            </p>
+
+            <button class="cta-button">منيو مطعم برافو</button>
+          </div>
+        </section>
+
+        <section class="pricing" id="pricing">
+          <h2 class="sub-heading">عنوان المطعم</h2>
+
+          <p class="pricing__text text text-max-width">
+            6 شارع النبوي المهندس - عمارات الفتح حي السفارات - مدينه نصر
+          </p>
+
+          <iframe
+            class="iframe"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d511120.71395916265!2d31.046254441852525!3d30.050673408602606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583e8e2d6fc6c5%3A0x7285e10e75bf6a63!2sBravo%20Restaurant!5e1!3m2!1sen!2seg!4v1782503815765!5m2!1sen!2seg"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </section>
+
+        <section class="subscribe widthed-section" id="contact">
+          <div class="subscribe__content">
+            <h2 class="sub-heading subscribe__heading">
+              اطلب اجمد برجر في برافو دلوقتي
+            </h2>
+
+            <p class="text">
+              كلمونا على : 01061225259 - 01118463309 - 0223514276
+            </p>
+            <p class="text">bravo2restaurant@gmail.com</p>
+          </div>
+
+          <button class="cta-button subscribe__button">تواصل معانا</button>
+        </section>
+      </main>
+
+      <footer id="footer" class="footer widthed-section">
+        <p class="footer__copyrights">
+          ©2026 By <strong class="highlight">Bravo</strong>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
